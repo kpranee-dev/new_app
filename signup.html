@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Your Call Signup</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+    <div class="signup-box">
+
+        <h1>📞 Make Your Call</h1>
+
+        <input type="text" id="name" placeholder="Full Name">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="password" id="password" placeholder="Password">
+        
+        <input type="tel" id="phone" placeholder="Phone Number">
+
+        <button onclick="createAccount()">
+            Create Account
+        </button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="signup.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Your Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body style="text-align:center; color:white; background:#0b1220;">
+
+    <h1>Welcome to MY APP</h1>
+
+    <img src="ChatGPT Image May 22, 2026, 10_28_27 AM.png" style="width:800px; height:500px; border-radius:50%; object-fit:cover;
+        border:3px solid white; box-shadow:0 0 15px rgba(255,255,255,0.3); margin-top:30px;" alt="Image">
+    <div style="margin-top:40px; padding:20px; font-size:18px; line-height:1.6;">
+
+        <h2 class="about-title">About Make Your Call</h2>
+
+        <h3 id="typing-text"></h3>
+
+
+        <script>
+            const text = "Make Your Call is a next-generation communication app that lets you connect with anyone instantly through fast, smooth, and crystal-clear calling features. It brings messaging, call requests, and high-quality video calls together in one simple and powerful platform. Designed with speed and ease in mind, the app ensures you never miss an important moment with your friends or family. Your conversations stay fully secure and private, giving you complete peace of mind while you talk. With Make Your Call, the world is just one tap away — fast, smart, and always connected.";
+            let index = 0;
+
+            function typeEffect() {
+                if (index < text.length) {
+                    document.getElementById("typing-text").innerHTML += text.charAt(index);
+                    index++;
+                    setTimeout(typeEffect, 50); // speed (lower = faster)
+                }
+            }
+
+            typeEffect();
+        </script>
+
+    </div>
+
+</body>
+
+</html>

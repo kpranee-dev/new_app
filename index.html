@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Your Call</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">📞 Make Your Call</div>
+
+        <a><class="nav-links">
+                <li><a onclick="scrollToSection('why')">Why</a></li>
+                <li><a onclick="scrollToSection('services')">Services</a></li>
+                <li><a onclick="scrollToSection('how')">How it Works</a></li>
+        </a>
+
+        <button class="get-started" onclick="openVideo()">Get Started</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Connect Instantly with Anyone</h1>
+        <p>A smart calling app for fast, secure and easy communication.</p>
+
+        <img src="WhatsApp Image 2026-05-22 at 4.18.00 PM.jpeg" alt="Calling Image" class="hero-img">
+
+        <button class="main-btn" onclick="openSignup()">Start Calling</button>
+    </section>
+
+    <!--⭐ FEATURES SECTION -->
+    <section class="features" id="services">
+        <h2 class="services-title">Our Services</h2>
+        <div class="box">
+            <img src="Messenger.jpg" alt="Instant Message" class="icon-img">
+            <h2>Instant Message</h2>
+            <p>Chat with your friends instantly in real time.</p>
+        </div>
+
+        <div class="box">
+            <img src="42362052738729540.jpg" alt="Call Request" class="icon-img">
+            <h2>Call Request</h2>
+            <p>Send and receive call requests easily.</p>
+        </div>
+
+        <div class="box">
+            <img src="video.png" alt="Video Call" class="icon-img">
+            <h2>Video Call</h2>
+            <p>High quality video calling anytime anywhere.</p>
+        </div>
+    </section>
+    <!-- WHY SECTION -->
+    <section class="why-section" id="why">
+
+        <h2>Why Make Your Call?</h2>
+
+        <div class="why-boxes">
+
+            <div class="why-box">
+                <h3>⚡ Fast Connection</h3>
+                <p>Connect instantly without delay anywhere anytime.</p>
+            </div>
+
+            <div class="why-box">
+                <h3>🔒 Secure Calls</h3>
+                <p>Your calls and messages are fully private and safe.</p>
+            </div>
+
+            <div class="why-box">
+                <h3>🌍 Global Access</h3>
+                <p>Talk to anyone around the world without limits.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="how-it-works" id="how">
+
+        <h2>How it Works</h2>
+
+        <div class="how-boxes">
+
+            <div class="how-box">
+                <h3>1. Sign Up</h3>
+                <p>Create your account in seconds.</p>
+            </div>
+
+            <div class="how-box">
+                <h3>2. Connect</h3>
+                <p>Find and connect with friends easily.</p>
+            </div>
+
+            <div class="how-box">
+                <h3>3. Start Call</h3>
+                <p>Make instant voice or video calls.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <div class="next-section">
+        <p class="app-text">You want to see my app:</p>
+        <button onclick="goNext()">Next Page</button>
+    </div>
+
+    <script>
+        function goNext() {
+            window.location.href = "next.html";
+        }
+    </script>
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+
+        <div class="footer-box">
+            <h2>📞 Make Your Call</h2>
+            <p>
+                Empowering communication through smart technology and modern calling features.
+                Connecting people instantly through messages, voice calls and video calls worldwide.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <p>Privacy Policy</p>
+            <p>Terms of Service</p>
+            <p>Contact Us</p>
+            <p>User Portal</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Headquarters</h3>
+            <p>Bangalore, India</p>
+
+            <h3>Contact</h3>
+            <p>🌐 Language</p>
+            <p>✉ Mail</p>
+            <p>📞 Call</p>
+        </div>
+
+    </footer>
+
+    <div class="copyright">
+        © 2026 Make Your Call. Connecting the world instantly.
+    </div>
+
+</body>
+
+</html>
